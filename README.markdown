@@ -1,3 +1,5 @@
+**UPDATE**: This repository has been defunct for some time. It will be taken private of January 1, 2028.
+
 CWAC AndDown: Markdown. Android. Perfect Together.
 ==================================================
 
